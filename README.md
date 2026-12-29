@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I’m Andrea Sestito 👋
 
-<!--
-**aandrew97/aandrew97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Backend Development
 
-Here are some ideas to get you started:
+I’m a software engineer with a focus on building reliable enterprise applications and backend services. I enjoy solving complex technical problems, improving software quality, and collaborating with teams to deliver maintainable solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies I work with
+
+- **Backend:** Java, Spring, Spring Boot, REST APIs, microservices
+- **Frontend:** Angular, React, Html, CSS, JavaScript
+- **Data & search:** PostgreSQL, Elasticsearch
+- **Platforms & delivery:** Apache Tomcat, Docker, OpenShift, Jenkins, Git
+
+## 🔍 What interests me
+
+- Software architecture and system integration
+- Clean, maintainable code and technical documentation
+- Performance, reliability, and continuous improvement
+- Learning through practical engineering challenges
+
+---
